@@ -1,0 +1,2 @@
+CroCoDeEL is a tool that detects cross-sample (aka well-to-well) contamination in shotgun metagenomic data.
+It accurately identifies contaminated samples but also pinpoints contamination sources and estimates contamination rates.
